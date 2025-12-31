@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>ESP8266 Control</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      background:#111;
+      color:white;
+      text-align:center;
+      font-family:Arial;
+    }
+    button {
+      padding:20px 40px;
+      font-size:22px;
+      margin:15px;
+      border:none;
+      border-radius:10px;
+    }
+    .on { background:green; color:white; }
+    .off { background:red; color:white; }
+  </style>
+</head>
+<body>
+
+  <h1>ESP8266 Servidor Web</h1>
+
+  <button class="on" onclick="fetch('/on')">ENCENDER</button><br>
+  <button class="off" onclick="fetch('/off')">APAGAR</button>
+
+</body>
+</html>
